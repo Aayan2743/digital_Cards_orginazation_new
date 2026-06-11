@@ -1,0 +1,1024 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+/* ================================
+   FONT SYSTEM
+================================ */
+/* @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+html {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+} */
+
+/* ================================
+   BASE LAYER (GLOBAL REFINEMENTS)
+================================ */
+/* @layer base {
+  body {
+    @apply bg-gray-100 dark:bg-gray-950 text-gray-900 dark:text-gray-100;
+  }
+
+  h1, h2, h3 {
+    @apply tracking-tight;
+  }
+} */
+
+/* ================================
+   COMPONENTS
+================================ */
+/* @layer components { */
+
+  /* BUTTONS */
+  /* .btn {
+    @apply px-4 py-2 rounded-lg font-medium text-sm
+           bg-blue-600 text-white
+           hover:bg-blue-700
+           active:scale-[0.98]
+           transition-all duration-150;
+  }
+
+  .btn-outline {
+    @apply px-4 py-2 rounded-lg font-medium text-sm
+           border border-gray-300 dark:border-gray-700
+           text-gray-700 dark:text-gray-200
+           hover:bg-gray-50 dark:hover:bg-gray-800
+           transition-all;
+  } */
+
+  /* .btn-success {
+    @apply px-4 py-2 rounded-lg font-medium text-sm
+           bg-green-600 text-white
+           hover:bg-green-700
+           transition-all;
+  } */
+
+  /* CARD */
+  /* .card {
+    @apply max-w-md mx-auto
+           bg-white dark:bg-gray-900
+           rounded-3xl
+           shadow-[0_20px_40px_rgba(0,0,0,0.12)]
+           overflow-hidden;
+  } */
+
+  /* AVATAR */
+  /* .avatar {
+    @apply w-24 h-24 rounded-full
+           bg-gray-200 dark:bg-gray-700
+           absolute -bottom-10 left-1/2 -translate-x-1/2
+           flex items-center justify-center
+           text-gray-500
+           shadow-xl;
+  }
+
+  .avatar.small {
+    @apply static w-20 h-20;
+  } */
+
+  /* INPUTS */
+  /* .input {
+    @apply w-full px-3 py-2 rounded-lg
+           border border-gray-300 dark:border-gray-700
+           bg-white dark:bg-gray-800
+           text-gray-900 dark:text-gray-100
+           placeholder-gray-400
+           focus:outline-none focus:ring-2 focus:ring-blue-500
+           transition;
+  } */
+
+  /* SECTION LABEL */
+  /* .section-label {
+    @apply text-xs uppercase tracking-wide
+           text-gray-400 mb-2;
+  } */
+
+  /* TAG / CHIP */
+  /* .chip {
+    @apply px-3 py-1 text-xs rounded-full
+           bg-orange-50 text-orange-700
+           dark:bg-gray-800 dark:text-orange-400;
+  } */
+
+  /* INFO ROW */
+  /* .info-row {
+    @apply flex items-center gap-3
+           text-sm text-gray-700 dark:text-gray-300;
+  }
+} */
+
+/* ================================
+   UTILITIES
+================================ */
+/* @layer utilities {
+  .text-muted {
+    @apply text-gray-500 dark:text-gray-400;
+  }
+
+  .glass {
+    @apply bg-white/70 dark:bg-gray-900/70
+           backdrop-blur-md;
+  }
+}
+
+
+.social-modern {
+  @apply w-10 h-10 rounded-xl
+         text-white
+         flex items-center justify-center
+         shadow-md
+         hover:shadow-lg
+         hover:scale-105
+         transition-all duration-200;
+}
+
+
+.contact-row {
+  @apply flex items-center gap-3
+         px-3 py-2
+         rounded-xl
+         bg-gray-50 dark:bg-gray-800
+         hover:bg-gray-100 dark:hover:bg-gray-700
+         transition;
+}
+
+.contact-icon {
+  @apply w-9 h-9 rounded-lg
+         flex items-center justify-center;
+}
+
+.contact-text {
+  @apply text-sm text-gray-800 dark:text-gray-200 font-medium;
+}
+
+.contact-link {
+  @apply text-sm font-medium text-blue-600 dark:text-blue-400
+         hover:underline;
+}
+
+.action-icon {
+  @apply w-11 h-11
+         rounded-xl
+         text-white
+         flex items-center justify-center
+         shadow-md
+         hover:shadow-lg
+         hover:scale-105
+         transition-all duration-200;
+}
+
+.action-primary {
+  @apply px-5 py-3
+         rounded-xl
+         bg-green-600 text-white
+         text-sm font-semibold
+         shadow
+         hover:bg-green-700
+         hover:shadow-lg
+         transition-all duration-200;
+}
+
+
+.section-card {
+  @apply rounded-2xl
+         bg-gray-50 dark:bg-gray-800
+         px-4 py-4;
+}
+
+.section-title {
+  @apply text-xs uppercase tracking-wide
+         text-gray-400;
+}
+
+.section-main {
+  @apply text-sm font-semibold
+         text-gray-900 dark:text-gray-100;
+}
+
+.section-sub {
+  @apply text-sm text-gray-600 dark:text-gray-400
+         leading-relaxed;
+}
+
+.service-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 gap-y-2 gap-x-3;
+}
+
+.service-item {
+  @apply text-sm text-gray-700 dark:text-gray-300
+         flex items-start gap-2;
+}
+
+.service-item::before {
+  content: "•";
+  @apply text-orange-500 font-bold;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+} */
+/* 
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+
+ :root {
+    --accent: 24 95% 53%;          
+    --text-primary: 240 10% 4%;
+    --text-secondary: 240 5% 20%;
+    --text-muted: 240 5% 45%;
+    --border: 220 13% 91%;
+    --bg-primary: 0 0% 98%;
+    --card-bg: 0 0% 100%;
+    --bg-secondary: 0 0% 96%;     
+  }
+
+  .dark {
+    --accent: 24 95% 53%;         
+    --text-primary: 0 0% 98%;
+    --text-secondary: 0 0% 80%;
+    --text-muted: 0 0% 60%;
+    --border: 0 0% 12%;
+    --bg-primary: 0 0% 4%;
+    --card-bg: 0 0% 7%;
+    --bg-secondary: 0 0% 10%;
+  }
+  html {
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    
+    @apply text-gray-900 dark:text-gray-100;
+
+  }
+
+  h1, h2, h3 {
+    @apply tracking-tight;
+  }
+  
+}
+
+@layer components {
+
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium text-sm
+           bg-blue-600 text-white
+           hover:bg-blue-700
+           active:scale-[0.98]
+           transition-all duration-150;
+  }
+
+  .btn-outline {
+    @apply px-4 py-2 rounded-lg font-medium text-sm
+           border border-gray-300 dark:border-gray-700
+           text-gray-700 dark:text-gray-200
+           hover:bg-gray-50 dark:hover:bg-gray-800
+           transition-all;
+  }
+
+  .btn-success {
+    @apply px-4 py-2 rounded-lg font-medium text-sm
+           bg-green-600 text-white
+           hover:bg-green-700
+           transition-all;
+  }
+
+
+  .card {
+    @apply max-w-md mx-auto
+           bg-white dark:bg-gray-900
+           rounded-3xl
+           shadow-[0_20px_40px_rgba(0,0,0,0.12)]
+           overflow-hidden;
+  }
+
+
+  .avatar {
+    @apply w-24 h-24 rounded-full
+           bg-gray-200 dark:bg-gray-700
+           absolute -bottom-10 left-1/2 -translate-x-1/2
+           flex items-center justify-center
+           text-gray-500
+           shadow-xl;
+  }
+
+  .avatar.small {
+    @apply static w-20 h-20;
+  }
+
+  
+  .input {
+    @apply w-full px-3 py-2 rounded-lg
+           border border-gray-300 dark:border-gray-700
+           bg-white dark:bg-gray-800
+           text-gray-900 dark:text-gray-100
+           placeholder-gray-400
+           focus:outline-none focus:ring-2 focus:ring-blue-500
+           transition;
+  }
+}
+
+@layer utilities {
+  .text-muted {
+    @apply text-gray-500 dark:text-gray-400;
+  }
+
+  .glass {
+    @apply bg-white/70 dark:bg-gray-900/70 backdrop-blur-md;
+  }
+}
+
+
+
+.social-modern {
+  @apply w-10 h-10 rounded-xl text-white flex items-center justify-center
+         shadow-md hover:shadow-lg hover:scale-105 transition-all duration-200;
+}
+
+.contact-row {
+  @apply flex items-center gap-3 px-3 py-2 rounded-xl
+         bg-gray-50 dark:bg-gray-800 hover:bg-gray-100 dark:hover:bg-gray-700 transition;
+}
+
+.contact-icon {
+  @apply w-9 h-9 rounded-lg flex items-center justify-center;
+}
+
+.contact-text {
+  @apply text-sm text-gray-800 dark:text-gray-200 font-medium;
+}
+
+.contact-link {
+  @apply text-sm font-medium text-blue-600 dark:text-blue-400 hover:underline;
+}
+
+.action-icon {
+  @apply w-11 h-11 rounded-xl text-white flex items-center justify-center
+         shadow-md hover:shadow-lg hover:scale-105 transition-all duration-200;
+}
+
+.action-primary {
+  @apply px-5 py-3 rounded-xl bg-green-600 text-white text-sm font-semibold
+         shadow hover:bg-green-700 hover:shadow-lg transition-all duration-200;
+}
+
+.section-card {
+  @apply rounded-2xl bg-gray-50 dark:bg-gray-800 px-4 py-4;
+}
+
+.section-title {
+  @apply text-xs uppercase tracking-wide text-gray-400;
+}
+
+.section-main {
+  @apply text-sm font-semibold text-gray-900 dark:text-gray-100;
+}
+
+.section-sub {
+  @apply text-sm text-gray-600 dark:text-gray-400 leading-relaxed;
+}
+
+.service-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 gap-y-2 gap-x-3;
+}
+
+.service-item {
+  @apply text-sm text-gray-700 dark:text-gray-300 flex items-start gap-2;
+}
+
+.service-item::before {
+  content: "•";
+  @apply text-orange-500 font-bold;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+} */
+
+/* 
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --accent: 24 95% 53%;
+    --accent-dark: 25 95% 60%;
+
+    --text-primary: 220 10% 5%;
+    --text-secondary: 220 8% 30%;
+    --text-muted: 220 6% 48%;
+    --text-light: 0 0% 98%;
+
+    --bg-primary: 0 0% 98.5%;
+    --bg-secondary: 0 0% 96.5%;
+    --card-bg: 0 0% 100%;
+
+    --border: 220 13% 88%;
+    --border-dark: 220 13% 26%;
+
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+    --shadow: 0 10px 25px rgba(0,0,0,0.10);
+    --shadow-lg: 0 20px 40px rgba(0,0,0,0.12);
+  }
+
+  .dark {
+    --accent: 24 95% 53%;
+    --accent-dark: 25 95% 65%;
+
+    --text-primary: 0 0% 98%;
+    --text-secondary: 0 0% 84%;
+    --text-muted: 0 0% 64%;
+    --text-light: 0 0% 100%;
+
+    --bg-primary: 0 0% 3.5%;
+    --bg-secondary: 0 0% 9%;
+    --card-bg: 0 0% 7%;
+
+    --border: 220 13% 26%;
+    --border-dark: 220 13% 40%;
+
+    --shadow-sm: 0 2px 6px rgba(0,0,0,0.45);
+    --shadow: 0 10px 30px rgba(0,0,0,0.5);
+    --shadow-lg: 0 20px 50px rgba(0,0,0,0.55);
+  }
+
+  html {
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[var(--bg-primary)] text-[var(--text-primary)] min-h-screen;
+    font-weight: 500;          
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight font-semibold text-[var(--text-primary)];
+  }
+} */
+/* 
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  :root {
+   
+    --accent: 192 88% 11%;          
+    --accent-dark: 192 70% 18%;     
+
+   
+    --text-primary: 192 88% 11%;    
+    --text-secondary: 192 30% 28%;
+    --text-muted: 192 15% 45%;
+    --text-light: 0 0% 100%;
+
+  
+    --bg-primary: 0 0% 100%;     
+    --bg-secondary: 0 0% 100%;
+    --card-bg: 0 0% 100%;
+
+   
+    --border: 210 18% 82%;
+    --border-dark: 192 25% 25%;
+
+   
+    --shadow-sm: 0 1px 3px rgba(3, 42, 51, 0.08);
+    --shadow: 0 10px 25px rgba(3, 42, 51, 0.12);
+    --shadow-lg: 0 20px 40px rgba(3, 42, 51, 0.18);
+  }
+
+  .dark {
+    --accent: 210 27% 92%;
+    --accent-dark: 210 18% 82%;
+
+    --text-primary: 210 27% 92%;
+    --text-secondary: 210 20% 80%;
+    --text-muted: 210 10% 65%;
+    --text-light: 0 0% 100%;
+
+    --bg-primary: 192 88% 8%;
+    --bg-secondary: 192 70% 10%;
+    --card-bg: 192 55% 12%;
+
+    --border: 192 25% 22%;
+    --border-dark: 192 20% 35%;
+
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.45);
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.6);
+  }
+
+  html {
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[var(--bg-primary)] text-[var(--text-primary)] min-h-screen;
+    font-weight: 500;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply tracking-tight font-semibold text-[var(--text-primary)];
+  }
+}
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center px-5 py-2.5 rounded-xl font-medium text-sm
+           bg-[hsl(var(--accent))] text-white
+           hover:bg-[hsl(var(--accent-dark))]
+           active:scale-[0.98]
+           shadow-sm hover:shadow
+           transition-all duration-200;
+  }
+
+  .btn-outline {
+    @apply px-5 py-2.5 rounded-xl font-medium text-sm
+           border border-[var(--border)] dark:border-[var(--border-dark)]
+           text-[var(--text-secondary)]
+           hover:bg-[var(--bg-secondary)] hover:text-[var(--text-primary)]
+           active:scale-[0.98]
+           transition-all duration-200;
+  }
+
+  .card {
+    @apply w-full max-w-[460px] mx-auto
+           bg-[var(--card-bg)]
+           rounded-3xl
+           shadow-[var(--shadow-lg)]
+           overflow-hidden
+           border border-[var(--border)] dark:border-[var(--border-dark)];
+  }
+
+  .avatar {
+    @apply w-28 h-28 rounded-full
+           border-4 border-white dark:border-gray-800
+           shadow-[var(--shadow)]
+           overflow-hidden
+           absolute -bottom-14 left-1/2 -translate-x-1/2
+           bg-white dark:bg-gray-800;
+  }
+
+  .avatar img {
+    @apply w-full h-full object-cover;
+  }
+
+  .input {
+    @apply w-full px-4 py-3 rounded-xl
+           bg-white dark:bg-gray-800
+           border border-[var(--border)] dark:border-[var(--border-dark)]
+           text-[var(--text-primary)]
+           placeholder-[var(--text-muted)]
+           focus:outline-none focus:border-[hsl(var(--accent))]
+           focus:ring-2 focus:ring-[hsl(var(--accent))/20%]
+           transition-all duration-200;
+  }
+
+
+  .contact-row {
+    @apply flex items-center gap-3.5
+           px-4 py-3.5 rounded-2xl
+           bg-[var(--bg-secondary)]
+           hover:bg-opacity-80                 
+           transition-all duration-200
+           border border-[var(--border)] dark:border-[var(--border-dark)];
+  }
+
+  .contact-icon {
+    @apply w-10 h-10 rounded-xl flex items-center justify-center
+           bg-[hsl(var(--accent))/12%] text-[hsl(var(--accent))]
+           dark:bg-[hsl(var(--accent))/18%] dark:text-[hsl(var(--accent))];
+  }
+
+  .contact-text {
+    @apply text-[15px] font-semibold text-[var(--text-primary)]
+           group-hover:text-[hsl(var(--accent))];
+  }
+
+  .section-title {
+    @apply text-xs uppercase tracking-wider font-semibold
+           text-[var(--text-muted)];
+  }
+
+  .section-main {
+    @apply text-[17.5px] font-bold text-[var(--text-primary)];
+  }
+
+  .section-sub {
+    @apply text-[14px] leading-relaxed text-[var(--text-secondary)];
+  }
+
+  .social-modern {
+    @apply w-11 h-11 rounded-xl flex items-center justify-center
+           text-white shadow-md hover:shadow-lg hover:scale-105
+           transition-all duration-200;
+  }
+
+  .action-primary {
+    @apply w-full py-3.5 rounded-xl
+           bg-[hsl(var(--accent))] hover:bg-[hsl(var(--accent-dark))]
+           text-white font-semibold text-[15px]
+           shadow-lg hover:shadow-xl active:scale-[0.98]
+           transition-all duration-200;
+  }
+
+  .glass {
+    @apply bg-white/75 dark:bg-gray-900/75 backdrop-blur-xl border border-white/20 dark:border-white/10;
+  }
+
+
+  .name {
+    @apply text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight;
+    font-weight: 800;
+  }
+
+  .title, .designation, .role {
+    @apply text-xl font-semibold leading-snug text-[var(--text-secondary)];
+    font-weight: 600;
+  }
+
+  .phone, .email, .website {
+    @apply text-base font-bold text-[var(--text-primary)];
+  }
+
+  .description, .company-address {
+    @apply text-base leading-relaxed text-[var(--text-secondary)];
+    font-weight: 500;
+  }
+
+  .footer-text {
+    @apply text-xs text-[var(--text-muted)];
+  }
+
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .animate-fadeInUp {
+    animation: fadeInUp 0.5s ease-out forwards;
+  }
+
+ 
+.custom-time-picker .react-time-picker {
+  width: 100%;
+}
+
+
+.custom-time-picker .react-time-picker__wrapper {
+  border: 1px solid #d1d5db;
+  border-radius: 16px;
+  padding: 12px 16px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+}
+
+
+
+ .custom-time-picker .react-time-picker__wrapper:focus-within {
+  border-color: #007979;
+  box-shadow: 0 0 0 2px rgba(3, 42, 51, 0.15);
+}
+
+
+.custom-time-picker input {
+  border: none !important;
+  outline: none !important;
+  font-size: 14px;
+  width: 100%;
+  text-align: center;
+}
+
+.custom-time-picker select {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+}
+
+.custom-time-picker .react-time-picker__inputGroup {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+
+.custom-time-picker .react-time-picker__clear-button {
+  display: none;
+}
+} */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --accent: 24 99% 59%;
+    --accent-dark: 24 99% 48%;
+
+    --brand: 180 100% 24%;
+
+    --text-primary: 180 100% 18%;
+    --text-secondary: 180 70% 25%;
+    --text-muted: 180 20% 45%;
+    --text-light: 0 0% 100%;
+
+    --bg-primary: 0 0% 100%;
+    --bg-secondary: 180 30% 98%;
+    --card-bg: 0 0% 100%;
+
+    --border: 180 20% 85%;
+    --border-dark: 180 30% 25%;
+
+    --shadow-sm: 0 1px 3px rgba(0, 121, 121, 0.08);
+    --shadow: 0 10px 25px rgba(0, 121, 121, 0.12);
+    --shadow-lg: 0 20px 40px rgba(0, 121, 121, 0.18);
+  }
+
+  .dark {
+    --accent: 24 99% 59%;
+    --accent-dark: 24 99% 48%;
+
+    --brand: 180 100% 24%;
+
+    --text-primary: 0 0% 100%;
+    --text-secondary: 180 20% 85%;
+    --text-muted: 180 10% 65%;
+    --text-light: 0 0% 100%;
+
+    --bg-primary: 180 70% 8%;
+    --bg-secondary: 180 60% 10%;
+    --card-bg: 180 55% 12%;
+
+    --border: 180 25% 22%;
+    --border-dark: 180 20% 35%;
+
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.45);
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.6);
+  }
+
+  html {
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[hsl(var(--bg-primary))] text-[hsl(var(--text-primary))] min-h-screen;
+    font-weight: 500;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply tracking-tight font-semibold text-[hsl(var(--text-primary))];
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center px-5 py-2.5 rounded-xl font-medium text-sm
+           bg-[hsl(var(--accent))] text-white
+           hover:bg-[hsl(var(--accent-dark))]
+           active:scale-[0.98]
+           shadow-sm hover:shadow
+           transition-all duration-200;
+  }
+
+  .btn-outline {
+    @apply px-5 py-2.5 rounded-xl font-medium text-sm
+           border border-[hsl(var(--border))] dark:border-[hsl(var(--border-dark))]
+           text-[hsl(var(--text-secondary))]
+           hover:bg-[hsl(var(--bg-secondary))]
+           hover:text-[hsl(var(--text-primary))]
+           active:scale-[0.98]
+           transition-all duration-200;
+  }
+
+  .card {
+    @apply w-full max-w-[460px] mx-auto
+           bg-[hsl(var(--card-bg))]
+           rounded-3xl
+           shadow-[var(--shadow-lg)]
+           overflow-hidden
+           border border-[hsl(var(--border))] dark:border-[hsl(var(--border-dark))];
+  }
+
+  .avatar {
+    @apply w-28 h-28 rounded-full
+           border-4 border-white dark:border-[hsl(var(--border-dark))]
+           shadow-[var(--shadow)]
+           overflow-hidden
+           absolute -bottom-14 left-1/2 -translate-x-1/2
+           bg-white dark:bg-[hsl(var(--card-bg))];
+  }
+
+  .avatar img {
+    @apply w-full h-full object-cover;
+  }
+
+  .input {
+    @apply w-full px-4 py-3 rounded-xl
+           bg-white dark:bg-[hsl(var(--card-bg))]
+           border border-[hsl(var(--border))] dark:border-[hsl(var(--border-dark))]
+           text-[hsl(var(--text-primary))]
+           placeholder-[hsl(var(--text-muted))]
+           focus:outline-none focus:border-[hsl(var(--accent))]
+           focus:ring-2 focus:ring-[hsl(var(--accent)/0.2)]
+           transition-all duration-200;
+  }
+
+  .contact-row {
+    @apply flex items-center gap-3.5
+           px-4 py-3.5 rounded-2xl
+           bg-[hsl(var(--bg-secondary))]
+           hover:bg-[hsl(var(--accent)/0.10)]
+           transition-all duration-200
+           border border-[hsl(var(--border))] dark:border-[hsl(var(--border-dark))];
+  }
+
+  .contact-icon {
+    @apply w-10 h-10 rounded-xl flex items-center justify-center;
+    background: rgba(0, 121, 121, 0.12);
+    color: #007979;
+  }
+
+  .contact-text {
+    @apply text-[15px] font-semibold text-[hsl(var(--text-primary))]
+           group-hover:text-[#007979];
+  }
+
+  .section-title {
+    @apply text-xs uppercase tracking-wider font-semibold
+           text-[hsl(var(--text-muted))];
+  }
+
+  .section-main {
+    @apply text-[17.5px] font-bold text-[hsl(var(--text-primary))];
+  }
+
+  .section-sub {
+    @apply text-[14px] leading-relaxed text-[hsl(var(--text-secondary))];
+  }
+
+  .social-modern {
+    @apply w-11 h-11 rounded-xl flex items-center justify-center
+           text-white shadow-md hover:shadow-lg hover:scale-105
+           transition-all duration-200;
+  }
+
+  .action-primary {
+    @apply w-full py-3.5 rounded-xl
+           bg-[hsl(var(--accent))] hover:bg-[hsl(var(--accent-dark))]
+           text-white font-semibold text-[15px]
+           shadow-lg hover:shadow-xl active:scale-[0.98]
+           transition-all duration-200;
+  }
+
+  .glass {
+    @apply bg-white/75 dark:bg-[hsl(var(--card-bg)/0.75)]
+           backdrop-blur-xl border border-white/20 dark:border-white/10;
+  }
+
+  .name {
+    @apply text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight;
+    font-weight: 800;
+  }
+
+  .title,
+  .designation,
+  .role {
+    @apply text-xl font-semibold leading-snug text-[hsl(var(--text-secondary))];
+    font-weight: 600;
+  }
+
+  .phone,
+  .email,
+  .website {
+    @apply text-base font-bold text-[hsl(var(--text-primary))];
+  }
+
+  .description,
+  .company-address {
+    @apply text-base leading-relaxed text-[hsl(var(--text-secondary))];
+    font-weight: 500;
+  }
+
+  .footer-text {
+    @apply text-xs text-[hsl(var(--text-muted))];
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fadeInUp {
+    animation: fadeInUp 0.5s ease-out forwards;
+  }
+
+  .custom-time-picker .react-time-picker {
+    width: 100%;
+  }
+
+  .custom-time-picker .react-time-picker__wrapper {
+    border: 1px solid hsl(var(--border));
+    border-radius: 16px;
+    padding: 12px 16px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    background: hsl(var(--card-bg));
+    color: hsl(var(--text-primary));
+  }
+
+  .custom-time-picker .react-time-picker__wrapper:focus-within {
+    border-color: #007979;
+    box-shadow: 0 0 0 2px rgba(0, 121, 121, 0.15);
+  }
+
+  .custom-time-picker input {
+    border: none !important;
+    outline: none !important;
+    font-size: 14px;
+    width: 100%;
+    text-align: center;
+    background: transparent;
+    color: hsl(var(--text-primary));
+  }
+
+  .custom-time-picker select {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: hsl(var(--text-primary));
+  }
+
+  .custom-time-picker .react-time-picker__inputGroup {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .custom-time-picker .react-time-picker__clear-button {
+    display: none;
+  }
+}
